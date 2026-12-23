@@ -44,16 +44,10 @@ I'm passionate about building products from the ground up, taking end-to-end own
 - Developed LLM evaluation pipelines, reducing hallucinated outputs by **30%**.
 - Increased retrieval throughput by **40%** and reduced median latency by **45%**.
 
-### Rivach AI — AI Software Engineer
-*July 2023 – July 2024*
 
-- Built Whisper-based speech recognition services using Python and FastAPI.
-- Improved transcription quality, reducing Word Error Rate (WER) by **32%**.
-- Optimized Whisper through quantization, reducing inference latency by **48%** and peak memory usage by **72.1%**.
-- Implemented validation and recovery mechanisms, reducing workflow failures by **28%**.
 
 ### RideBuddy Inc. — Software Engineer
-*January 2022 – July 2023*
+
 
 - Developed full-stack applications and backend microservices serving **80,000+ users**.
 - Built Kafka-based event processing handling **10,000+ daily events**.
