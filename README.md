@@ -1,4 +1,3 @@
-
 # Hi there, I'm Revanth Malladi 👋
 
 [![GitHub](https://img.shields.io/badge/GitHub-Profile-181717?logo=github)](https://github.com/revanth2802)
@@ -7,34 +6,25 @@
 
 ## 🧑‍💻 About Me
 
-I'm an **AI Engineer and Full-Stack Software Engineer** with a background in Software Engineering from **San José State University**.
+I'm an **AI Engineer and Full-Stack Software Engineer** with a Master's in Software Engineering from **San José State University**.
 
-I specialize in building production-grade AI systems, including voice agents, autonomous agent orchestration, LLM evaluation pipelines, and scalable backend infrastructure.
+I specialize in building production-grade AI systems, autonomous agents, scalable backend infrastructure, and intelligent workflow automation.
 
-I'm passionate about building products from the ground up, taking end-to-end ownership, and solving real-world problems through AI.
+I'm passionate about translating complex business problems into reliable software solutions, building products from the ground up, and taking end-to-end ownership from system design to production deployment.
 
 ### What I Work On
 
-- 🎙️ **Voice AI:** Speech recognition, text-to-speech, audio preprocessing, model quantization, and GPU-backed inference.
-- 🤖 **Agentic AI:** Stateful agents, MCP, tool calling, dynamic workflows, and persistent memory.
-- 🧠 **Applied AI & LLMs:** RAG pipelines, semantic retrieval, structured output generation, and model orchestration.
-- 📊 **AI Evaluation:** Execution tracing, failure classification, regression testing, and inference benchmarking.
-- ⚙️ **Backend Engineering:** Distributed systems, microservices, event-driven architecture, and high-performance APIs.
+- 🤖 **Agentic AI:** Autonomous agents, MCP, tool orchestration, persistent memory, and human-in-the-loop workflows.
+- 🧠 **Applied AI:** LLM orchestration, RAG, semantic retrieval, and structured output generation.
+- ⚡ **Workflow Automation:** Multi-step business workflows, system integrations, and intelligent decision-making.
+- 📊 **AI Evaluation:** Execution tracing, failure classification, regression testing, and reliability engineering.
+- ⚙️ **Backend Engineering:** Distributed systems, microservices, event-driven architecture, and scalable APIs.
 - 💻 **Full-Stack Development:** React, Next.js, TypeScript, and responsive product interfaces.
 - ☁️ **Cloud Infrastructure:** AWS, GCP, Docker, Kubernetes, and automated CI/CD pipelines.
 
 ---
 
 ## 💼 Professional Experience
-
-### Pecus.AI — Founding AI Engineer
-*April 2026 – November 2026*
-
-- Built reusable voice agents with client-specific prompts, business rules, scoring criteria, and tool permissions.
-- Deployed GPU-backed speech inference pipelines with audio denoising before transcription.
-- Developed MCP-based orchestration supporting **2,700+ callable tools**.
-- Built agent evaluation systems using execution traces and task-completion scoring across **500+ workflows**.
-- Improved workflow success rates by **30%** and reduced execution failures by **40%**.
 
 ### Trava AI (YC W25) — Software Engineering Intern
 *May 2025 – August 2025*
@@ -43,55 +33,58 @@ I'm passionate about building products from the ground up, taking end-to-end own
 - Improved classification accuracy by **35%** using semantic retrieval and reranking.
 - Developed LLM evaluation pipelines, reducing hallucinated outputs by **30%**.
 - Increased retrieval throughput by **40%** and reduced median latency by **45%**.
-
-
+- Developed scalable backend services supporting AI-powered business workflows.
 
 ### RideBuddy Inc. — Software Engineer
-
 
 - Developed full-stack applications and backend microservices serving **80,000+ users**.
 - Built Kafka-based event processing handling **10,000+ daily events**.
 - Achieved sub-200ms API latency using PostgreSQL, MongoDB, and Redis.
+- Developed booking workflows, ride management systems, and real-time trip tracking.
 - Implemented retries, circuit breakers, automated testing, and AWS deployments.
 
 ---
 
 ## 🚀 Featured Projects
 
-### 🎙️ Vorin.app — Voice AI Assistant
-
-**Tech Stack:** Deepgram, Whisper, MiniMax, Supabase, React Native
-
-- Built a speech-to-action pipeline that converts natural voice instructions into tasks, reminders, and calendar events.
-- Implemented multi-intent extraction and structured output validation.
-- Preserved context across user interactions.
-- Achieved end-to-end processing latency under **3 seconds**.
-
 ### 🤖 Pecus.AI — Autonomous Agent Platform
 
 **Tech Stack:** Python, LangGraph, OpenAI Agents SDK, MCP
 
-- Developed stateful agents with dynamic tool routing and persistent memory.
-- Built a reusable tool orchestration architecture.
-- Implemented permission controls, human approval gates, and execution tracing.
-- Designed evaluation and recovery mechanisms for complex agent workflows.
+- Developed autonomous agents with stateful execution, dynamic tool routing, and persistent memory.
+- Built reusable MCP-based orchestration supporting **2,700+ callable tools**.
+- Implemented access controls, human approval gates, and execution tracing.
+- Designed evaluation and recovery mechanisms across **500+ workflows**.
+- Improved workflow success rates by **30%** and reduced execution failures by **40%**.
 
 [GitHub Repository](https://github.com/revanth2802/pecus.ai)
 
-### 💰 LedgerMind.io — Financial Reconciliation AI Agent
+### 💰 LedgerMind.io — AI-Powered Financial Automation
 
 **Tech Stack:** Next.js, Python, OpenAI, PostgreSQL, pgvector
 
-- Built an AI-powered financial transaction reconciliation system.
-- Combined semantic retrieval with deterministic rule validation.
+- Built an intelligent financial automation platform supporting transaction reconciliation.
+- Combined semantic retrieval with deterministic business rule validation.
+- Implemented persistent memory, structured data processing, and audit logging.
 - Achieved **94.87% transaction matching accuracy**.
 - Reduced audit preparation time from **12 days to under 2 hours**.
+
+[Website](https://ledgermind.io/)
+
+### 🎙️ VOCALS — Intelligent Personal Assistant
+
+**Tech Stack:** Deepgram, Whisper, MiniMax, Supabase, React Native
+
+- Built an AI assistant that converts natural language instructions into actionable tasks, reminders, and calendar events.
+- Implemented multi-intent extraction and structured output validation.
+- Preserved context across user interactions.
+- Achieved end-to-end processing latency under **3 seconds**.
 
 ### 🖼️ Multimodal Voice-to-Image Retrieval
 
 **Tech Stack:** Python, Whisper, BERT, Vision Transformers, PyTorch
 
-- Developed a multimodal retrieval system that searches images using spoken instructions.
+- Developed a multimodal retrieval system using spoken instructions.
 - Combined speech recognition, text embeddings, and visual embeddings.
 - Improved retrieval accuracy by **25%** and reduced inference latency by **30%**.
 
@@ -128,42 +121,55 @@ I'm passionate about building products from the ground up, taking end-to-end own
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square)
 
-### AI, Machine Learning & Voice AI
+### AI & Agentic Systems
 
-- Whisper, Deepgram, ASR, TTS
-- GPT, Claude, MiniMax
-- LangGraph, LangChain, OpenAI Agents SDK
+- OpenAI, Claude, Gemini, Amazon Bedrock
+- LangGraph, LangChain, OpenAI Agents SDK, Claude Agent SDK
 - Model Context Protocol (MCP)
+- Autonomous Agents, Tool Calling, Workflow Orchestration
 - RAG, Embeddings, Semantic Search
-- Model Quantization, GPU Inference
+- Persistent Memory, Human-in-the-Loop Systems
+- LLM Evaluation, Execution Tracing, Output Validation
 - PyTorch, TensorFlow, Transformers
-- LLM Evaluation, WER, Output Validation
+- Whisper, Deepgram, ASR, Model Quantization
 
-### Backend & Databases
+### Backend & Distributed Systems
 
-- FastAPI, Node.js, Express.js, Flask
+- FastAPI, Node.js, Express.js, Fastify, Flask
 - REST APIs, GraphQL, WebSockets, Webhooks
 - PostgreSQL, pgvector, MongoDB, Redis
-- Kafka, Microservices, Distributed Systems
+- Kafka, Microservices, Event-Driven Architecture
+- Background Workers, Asynchronous Processing
+- Idempotency, Automated Retries, Circuit Breakers
 
 ### Frontend & Mobile
 
 - React.js, Next.js, React Native
 - TypeScript, Tailwind CSS, Material UI
+- Swift, SwiftUI
+- Responsive Design, Accessibility
 
 ### Cloud & DevOps
 
 - AWS, Amazon Bedrock, Lambda, ECS, S3
-- Google Cloud, Vertex AI
+- Google Cloud, Vertex AI, Cloud Run
 - Docker, Kubernetes, Terraform
 - GitHub Actions, Jenkins, CI/CD
 - OpenTelemetry, CloudWatch
+
+### Security & Reliability
+
+- OAuth 2.0, SSO, RBAC
+- Input and Output Validation
+- Audit Logging, Access Controls
+- Unit Testing, Integration Testing
+- Prompt Injection Mitigation
 
 ### AI Development Tools
 
 - Claude Code
 - Cursor
-- AI-assisted development and code review
+- AI-Assisted Development and Code Review
 
 ---
 
@@ -208,4 +214,4 @@ I'm passionate about building products from the ground up, taking end-to-end own
 
 ---
 
-**Passionate about building intelligent systems, shipping meaningful products, and solving real-world problems through AI.**
+**Building intelligent systems that solve real-world problems and deliver measurable business impact.**
