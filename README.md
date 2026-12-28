@@ -27,7 +27,7 @@ I'm passionate about translating complex business problems into reliable softwar
 ## 💼 Professional Experience
 
 ### Trava AI (YC W25) — Software Engineering Intern
-*May 2025 – August 2025*
+
 
 - Architected production RAG pipelines processing **80,000+ trade documents**.
 - Improved classification accuracy by **35%** using semantic retrieval and reranking.
@@ -56,12 +56,15 @@ I'm passionate about translating complex business problems into reliable softwar
 - Implemented access controls, human approval gates, and execution tracing.
 - Designed evaluation and recovery mechanisms across **500+ workflows**.
 - Improved workflow success rates by **30%** and reduced execution failures by **40%**.
-
+  
+[Website](https://www.pecus.ai)
 [GitHub Repository](https://github.com/revanth2802/pecus.ai)
 
-### 💰 LedgerMind.io — AI-Powered Financial Automation
 
-**Tech Stack:** Next.js, Python, OpenAI, PostgreSQL, pgvector
+
+### 💰 LedgerMind.io — Institutional Memory Infrastructure for AI
+
+**Use Case:** AI-Powered Financial Automation and Reconciliation
 
 - Built an intelligent financial automation platform supporting transaction reconciliation.
 - Combined semantic retrieval with deterministic business rule validation.
@@ -71,7 +74,7 @@ I'm passionate about translating complex business problems into reliable softwar
 
 [Website](https://ledgermind.io/)
 
-### 🎙️ VOCALS — Intelligent Personal Assistant
+### 🎙️ VOCALS — Intelligent Voice Assistant
 
 **Tech Stack:** Deepgram, Whisper, MiniMax, Supabase, React Native
 
@@ -176,8 +179,7 @@ I'm passionate about translating complex business problems into reliable softwar
 ## 🎓 Education
 
 **San José State University**
-- M.S. in Software Engineering
-- GPA: 3.8/4.0
+- Master's in Software Engineering
 
 **Vellore Institute of Technology**
 - Bachelor's in Computer Science and Engineering
